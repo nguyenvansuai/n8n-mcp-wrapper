@@ -1,0 +1,19 @@
+{
+  "name": "n8n-mcp-oauth-wrapper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OAuth 2.1 wrapper truoc n8n-mcp — moi tai khoan Claude dang nhap rieng va tu dong duoc gan dung n8n API key cua ho",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "user": "node manage-user.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
